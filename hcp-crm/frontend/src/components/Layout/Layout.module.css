@@ -1,0 +1,99 @@
+.shell {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  background: var(--sidebar-bg);
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.brandIcon {
+  font-size: 24px;
+  color: var(--color-accent);
+}
+
+.brandText {
+  font-size: 18px;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: -0.3px;
+}
+
+.brandText strong {
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+/* Nav */
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 8px;
+  gap: 2px;
+  flex: 1;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: var(--radius-md);
+  color: rgba(255,255,255,.6);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  transition: background .15s, color .15s;
+  text-decoration: none;
+}
+
+.navItem:hover {
+  background: rgba(255,255,255,.07);
+  color: #fff;
+}
+
+.navItem.active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.navIcon {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.navLabel { line-height: 1; }
+
+.sidebarFooter {
+  padding: 12px 20px;
+  border-top: 1px solid rgba(255,255,255,.06);
+}
+
+.version {
+  font-size: var(--font-size-xs);
+  color: rgba(255,255,255,.3);
+}
+
+/* ── Main ── */
+.main {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--color-neutral-50);
+  padding: 28px 32px;
+}

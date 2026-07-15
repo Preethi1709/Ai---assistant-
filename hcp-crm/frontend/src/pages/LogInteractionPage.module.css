@@ -1,0 +1,111 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pageHeader {
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-neutral-900);
+}
+
+.subtitle {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-500);
+  margin-top: 4px;
+}
+
+/* Split panel */
+.splitPanel {
+  display: grid;
+  grid-template-columns: 1fr 32px 1fr;
+  gap: 0;
+  flex: 1;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.formPanel,
+.chatPanelWrapper {
+  background: #fff;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-neutral-100);
+  background: var(--color-neutral-50);
+}
+
+.panelBadge {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 99px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.aiBadge {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.panelTitle {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: var(--color-neutral-700);
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.dividerLabel {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-neutral-400);
+  background: var(--color-neutral-50);
+  padding: 4px 0;
+  z-index: 1;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: var(--color-neutral-200);
+}
+
+@media (max-width: 900px) {
+  .splitPanel {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 32px auto;
+  }
+  .divider::before {
+    top: 50%; bottom: auto;
+    left: 0; right: 0;
+    width: auto; height: 1px;
+  }
+}
